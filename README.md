@@ -15,7 +15,7 @@ Supervised by Prof. Martin Henz. Source Academy is the open-source programming e
 
 ### 🚀 Projects
 
-**O(1) Exchange** — limit order book and matching engine
+**O(1) Exchange (https://github.com/Akshay-2007-1/o1-exchange-engine)** — limit order book and matching engine
 *NUS Orbital 2026, Apollo (Advanced) level, team of 2 — owned the matching engine internals*
 - Replaced a `std::map` order book with an O(1) hierarchical bitmap price index using hardware count-trailing-zeros instructions, giving constant-time best bid/ask lookup independent of book depth.
 - Eliminated per-order heap allocation with a pre-allocated order pool and replaced hash maps with contiguous vectors, laying out structures for cache-line locality and adding branch hints on the matching hot path.
