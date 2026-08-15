@@ -1,15 +1,8 @@
-# Hi, I'm Shrey 👋
+# Shrey Jain
 
-CS student at the National University of Singapore, currently building low-latency systems and working on Source Academy's teaching tools.
+CS student at the National University of Singapore
 
 📍 Singapore &nbsp;·&nbsp; ✉️ [shreyjain5132@gmail.com](mailto:shreyjain5132@gmail.com) &nbsp;·&nbsp; 🔗 [LinkedIn](https://linkedin.com/in/shreyjain5132)
-
----
-
-### 🔭 Currently
-
-- **Teaching Assistant**, CS1101S Programming Methodology I — NUS School of Computing (Aug–Dec 2026)
-- Advisor/consultant for future Source Academy contributors, following my internship there
 
 ### 💼 Experience
 
