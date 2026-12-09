@@ -1,15 +1,17 @@
 # Shrey Jain
 
+Singapore | [shreyjain5132@gmail.com](mailto:shreyjain5132@gmail.com) | [LinkedIn](https://linkedin.com/in/shreyjain5132)
+
 CS undergrad @ NUS | Frontend and Plugins Head of [Source Academy](https://github.com/source-academy) @ NUS School of Computing
 
-Singapore | [shreyjain5132@gmail.com](mailto:shreyjain5132@gmail.com) | [LinkedIn](https://linkedin.com/in/shreyjain5132)
+I am interested in solving challenging algorithmic problems, optimising code to abstraction-breaking levels, and understanding systems to their very core.
 
 ### Open-Source Software Contributions
 
-As a **Software Engineering Intern at NUS School of Computing supervised by Prof. Martin Henz**, I worked on Source Academy, the open-source programming environment and learning platform used by introductory CS courses at NUS.
+As a **Software Engineering Intern at NUS School of Computing supervised by Prof. Martin Henz**, I worked on [Source Academy](https://github.com/source-academy), the open-source programming environment and learning platform used by introductory CS courses at NUS.
 
 - **Stepper** (steps through programs line-by-line with per-step explanations) — fixed a backlog of outstanding issues and bugs found through extensive testing, then migrated it off a JavaScript-only implementation onto the new Conductor framework via language-agnostic runner-side and host-side plugins. Used that to ship Python support, going beyond feature parity by implementing complex-number support and per-step cumulative output display.
-- **Data visualiser** (renders box-and-pointer diagrams of data structures) — migrated from the JavaScript-only implementation to the Conductor framework and added Python support.
+- **Data Visualiser** (renders box-and-pointer diagrams of data structures) — migrated from the JavaScript-only implementation to the Conductor framework and added Python support.
 
 Overall: I authored 36 merged PRs, resolved 15 issues, filed 9 issues, and reviewed 33 PRs from colleagues and Prof. Henz across 8
 repositories of Source Academy. These features were used by the next semester's CS1101S cohort of 600+ students.
