@@ -6,7 +6,7 @@ CS undergrad @ NUS | Frontend and Plugins Head of [Source Academy](https://githu
 
 I am interested in solving challenging algorithmic problems, optimising code to abstraction-breaking levels, and understanding systems to their very core.
 
-### Open-Source Work
+### Open-Source Contributions
 
 As a **Software Engineering Intern at NUS School of Computing supervised by Prof. Martin Henz**, I worked on [Source Academy](https://github.com/source-academy), the open-source programming environment and learning platform used by introductory CS courses at NUS.
 
