@@ -1,29 +1,32 @@
 # Shrey Jain
 
-CS student at the National University of Singapore
+CS student at the National University of Singapore | Frontend and Plugins Head of [Source Academy](https://github.com/source-academy)
 
-📍 Singapore &nbsp;·&nbsp; ✉️ [shreyjain5132@gmail.com](mailto:shreyjain5132@gmail.com) &nbsp;·&nbsp; 🔗 [LinkedIn](https://linkedin.com/in/shreyjain5132)
+Singapore | [shreyjain5132@gmail.com](mailto:shreyjain5132@gmail.com) | [LinkedIn](https://linkedin.com/in/shreyjain5132)
 
-### 💼 Experience
+### Open-Source Software Contributions
 
-**Software Engineering Intern, NUS School of Computing — Source Academy** (May–Jul 2026)
-Supervised by Prof. Martin Henz. Source Academy is the open-source programming environment and learning platform used by introductory CS courses at NUS.
+As a **Software Engineering Intern at NUS School of Computing supervised by Prof. Martin Henz**, (May–Jul 2026), I worked on Source Academy, the open-source programming environment and learning platform used by introductory CS courses at NUS.
 
-- **Stepper** (steps through programs line-by-line with per-step explanations) — fixed a backlog of outstanding issues and bugs found through extensive testing, then migrated it off a JavaScript-only implementation onto the new Conductor framework via language-agnostic runner-side and host-side plugins. Used that to ship Python support, going beyond feature parity with complex-number support and per-step cumulative output display.
-- **Data visualiser** (renders box-and-pointer diagrams of data structures) — migrated from a JavaScript-only implementation to Conductor and added Python support.
-- Across 8 repositories: 36 merged PRs, 15 issues resolved, 9 issues filed, 33 PRs reviewed.
+- **Stepper** (steps through programs line-by-line with per-step explanations) — fixed a backlog of outstanding issues and bugs found through extensive testing, then migrated it off a JavaScript-only implementation onto the new Conductor framework via language-agnostic runner-side and host-side plugins. Used that to ship Python support, going beyond feature parity by implementing complex-number support and per-step cumulative output display.
+- **Data visualiser** (renders box-and-pointer diagrams of data structures) — migrated from the JavaScript-only implementation to the Conductor framework and added Python support.
 
-### 🚀 Projects
+Overall: I authored 36 merged PRs, resolved 15 issues, filed 9 issues, and reviewed 33 PRs from colleagues and Prof. Henz across 8
+repositories of Source Academy. These features were used by the next semester's CS1101S cohort of 600+ students.
 
-**O(1) Exchange (https://github.com/Akshay-2007-1/o1-exchange-engine)** — limit order book and matching engine
+Work involved: TypeScript, React, UI/UX, Python
+
+### Projects
+
+**O(1) Exchange (https://github.com/O-1-Exchange/o1-exchange-engine)** — limit order book and matching engine
 *NUS Orbital 2026, Apollo (Advanced) level, team of 2 — owned the matching engine internals*
 - Replaced a `std::map` order book with an O(1) hierarchical bitmap price index using hardware count-trailing-zeros instructions, giving constant-time best bid/ask lookup independent of book depth.
 - Eliminated per-order heap allocation with a pre-allocated order pool and replaced hash maps with contiguous vectors, laying out structures for cache-line locality and adding branch hints on the matching hot path.
 - Cut wire overhead on the order-entry path by moving the WebSocket protocol from JSON to Simple Binary Encoding.
+Work involved: C++, software development, low-latency, trading systems
 
 **[cls](https://github.com/Shrey5132/claude-session-manager)** — global session manager for Claude Code
 Merges Claude Code's per-directory session lists into a single view, adds a recoverable trash for sessions, and can resume or start new sessions from any working directory.
 
-### 🛠️ Languages & Tools
-
-Java · C · C++ · JavaScript · TypeScript · Python &nbsp;|&nbsp; Git · GitHub
+### Languages, Tools and Frameworks
+C++, Java, 
