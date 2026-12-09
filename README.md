@@ -31,4 +31,5 @@ Work involved: TypeScript, React, UI/UX, Python
 Work involved: C++, software development, low-latency, trading systems
 
 **[cls](https://github.com/Shrey5132/claude-session-manager)** — global session manager for Claude Code
+
 Merges Claude Code's per-directory session lists into a single view, adds a recoverable trash for sessions, and can resume or start new sessions from any working directory.
