@@ -1,6 +1,6 @@
 # Shrey Jain
 
-CS student at the National University of Singapore | Frontend and Plugins Head of [Source Academy](https://github.com/source-academy)
+CS undergrad @ NUS | Frontend and Plugins Head of [Source Academy](https://github.com/source-academy) @ NUS School of Computing
 
 Singapore | [shreyjain5132@gmail.com](mailto:shreyjain5132@gmail.com) | [LinkedIn](https://linkedin.com/in/shreyjain5132)
 
@@ -18,7 +18,7 @@ Work involved: TypeScript, React, UI/UX, Python
 
 ### Projects
 
-**O(1) Exchange (https://github.com/O-1-Exchange/o1-exchange-engine)** — limit order book and matching engine
+**[O(1) Exchange](https://github.com/O-1-Exchange/o1-exchange-engine)** — limit order book and matching engine
 *NUS Orbital 2026, Apollo (Advanced) level, team of 2 — owned the matching engine internals*
 - Replaced a `std::map` order book with an O(1) hierarchical bitmap price index using hardware count-trailing-zeros instructions, giving constant-time best bid/ask lookup independent of book depth.
 - Eliminated per-order heap allocation with a pre-allocated order pool and replaced hash maps with contiguous vectors, laying out structures for cache-line locality and adding branch hints on the matching hot path.
@@ -27,6 +27,3 @@ Work involved: C++, software development, low-latency, trading systems
 
 **[cls](https://github.com/Shrey5132/claude-session-manager)** — global session manager for Claude Code
 Merges Claude Code's per-directory session lists into a single view, adds a recoverable trash for sessions, and can resume or start new sessions from any working directory.
-
-### Languages, Tools and Frameworks
-C++, Java, 
