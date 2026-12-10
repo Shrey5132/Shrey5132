@@ -18,7 +18,7 @@ repositories of Source Academy. These features are being used by the CS1101S coh
 
 Work involved: TypeScript, UI/UX, React, Python
 
-Following the internship, I was appointed as the Frontend and Plugins Head by Prof. Martin Henz to maintain the frontend and plugins repositories and guide incoming Source Academy contributors working in those repositories.
+Following the internship, I was appointed as the **Frontend and Plugins Head** by Prof. Martin Henz to maintain the frontend and plugins repositories and guide incoming Source Academy contributors working in those repositories.
 
 ### Projects
 
