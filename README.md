@@ -8,7 +8,7 @@ I am interested in solving challenging algorithmic problems, optimising code to 
 
 ### Open-Source Contributions
 
-As a **Software Engineering Intern at NUS School of Computing supervised by Prof. Martin Henz**, I worked on [Source Academy](https://github.com/source-academy), the open-source programming environment and learning platform used by introductory CS courses at NUS.
+As a **Project Intern at NUS School of Computing supervised by Prof. Martin Henz**, I worked on [Source Academy](https://github.com/source-academy), the open-source programming environment and learning platform used by introductory CS courses at NUS.
 
 - **Stepper** (steps through programs line-by-line with per-step explanations) — fixed a backlog of outstanding issues and bugs found through extensive testing, then migrated it off a JavaScript-only implementation onto the new Conductor framework via language-agnostic runner-side and host-side plugins. Used that to ship Python support, going beyond feature parity by implementing complex-number support and per-step cumulative output display.
 - **Data Visualiser** (renders box-and-pointer diagrams of data structures) — migrated from the JavaScript-only implementation to the Conductor framework and added Python support.
