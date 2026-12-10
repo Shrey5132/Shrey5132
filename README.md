@@ -14,7 +14,7 @@ As a **Software Engineering Intern at NUS School of Computing supervised by Prof
 - **Data Visualiser** (renders box-and-pointer diagrams of data structures) — migrated from the JavaScript-only implementation to the Conductor framework and added Python support.
 
 Overall: I authored 36 merged PRs, resolved 15 issues, filed 9 issues, and reviewed 33 PRs from colleagues and Prof. Henz across 8
-repositories of Source Academy. These features were used by the next semester's CS1101S cohort of 600+ students.
+repositories of Source Academy. These features are being used by the CS1101S cohort of 600+ students.
 
 Work involved: TypeScript, React, UI/UX, Python
 
