@@ -2,7 +2,7 @@
 
 Singapore | [shreyjain5132@gmail.com](mailto:shreyjain5132@gmail.com) | [LinkedIn](https://linkedin.com/in/shreyjain5132)
 
-CS undergrad @ NUS | Frontend and Plugins Head of [Source Academy](https://github.com/source-academy) @ NUS School of Computing
+CS undergrad @ NUS | Frontend and Plugins Head, [Source Academy](https://github.com/source-academy)
 
 I am interested in solving challenging algorithmic problems, optimising code to abstraction-breaking levels, and understanding systems to their very core.
 
@@ -17,6 +17,8 @@ Overall: I authored 36 merged PRs, resolved 15 issues, filed 9 issues, and revie
 repositories of Source Academy. These features are being used by the CS1101S cohort of 600+ students.
 
 Work involved: TypeScript, UI/UX, React, Python
+
+Following the internship, I was appointed as the Frontend and Plugins Head by Prof. Martin Henz to maintain the frontend and plugins repositories and guide incoming Source Academy contributors working in those repositories.
 
 ### Projects
 
