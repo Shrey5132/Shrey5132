@@ -16,7 +16,7 @@ As a **Software Engineering Intern at NUS School of Computing supervised by Prof
 Overall: I authored 36 merged PRs, resolved 15 issues, filed 9 issues, and reviewed 33 PRs from colleagues and Prof. Henz across 8
 repositories of Source Academy. These features are being used by the CS1101S cohort of 600+ students.
 
-Work involved: TypeScript, React, UI/UX, Python
+Work involved: TypeScript, UI/UX, React, Python
 
 ### Projects
 
@@ -28,7 +28,7 @@ Work involved: TypeScript, React, UI/UX, Python
 - Eliminated per-order heap allocation with a pre-allocated order pool and replaced hash maps with contiguous vectors, laying out structures for cache-line locality and adding branch hints on the matching hot path.
 - Cut wire overhead on the order-entry path by moving the WebSocket protocol from JSON to Simple Binary Encoding.
 
-Work involved: C++, software development, low-latency, trading systems
+Work involved: C++, low-latency, trading systems
 
 **[cls](https://github.com/Shrey5132/claude-session-manager)** — global session manager for Claude Code
 
