@@ -2,7 +2,7 @@
 
 Singapore | [shreyjain5132@gmail.com](mailto:shreyjain5132@gmail.com) | [LinkedIn](https://linkedin.com/in/shreyjain5132)
 
-CS undergrad @ NUS | Frontend and Plugins Head, [Source Academy](https://github.com/source-academy)
+CS undergrad @ NUS | Frontend and Plugins Head, [Source Academy](https://github.com/source-academy) | C++ trading systems
 
 I am interested in solving challenging algorithmic problems, optimising code to abstraction-breaking levels, and understanding systems to their very core.
 
