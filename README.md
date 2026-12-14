@@ -30,7 +30,7 @@ Personal rebuild and extension of my Orbital matching engine, focused on underst
 - Implemented price/time-priority matching, partial fills, cancellations, cash/share reservation and settlement, and self-trade prevention using preallocated order pools and hierarchical price bitmaps.
 - Validated behavior with 69 test scenarios, 2,500 seeded randomized commands checked against an independent model, and multi-client socket tests. Normal and sanitizer builds pass CI on Windows, macOS, and Linux.
 
-Work involved: C++20, boost::asio sockets, low latency, trading systems
+Work involved: C++, boost::asio sockets, low-latency, trading systems
 
 **[O(1) Exchange](https://github.com/O-1-Exchange/o1-exchange-engine)** — limit order book and matching engine
 
