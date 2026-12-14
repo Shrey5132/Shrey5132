@@ -24,11 +24,10 @@ Following the internship, I was appointed as the **Frontend and Plugins Head** b
 
 **[Exchange Engine](https://github.com/Shrey5132/exchange-engine)** — C++20 TCP trading server and matching engine
 
-Personal rebuild and extension of my Orbital matching engine, focused on understanding C++ networking and exchange internals.
+Personal rebuild and extension of my Orbital project, focused on C++ networking and exchange internals.
 
-- Built a single-threaded Boost.Asio server with asynchronous socket reads/writes and a fixed 16-byte binary protocol for multiple clients.
+- Built a single-threaded Boost.Asio server with asynchronous socket reads/writes and a fixed 16-byte TCP protocol for multiple clients.
 - Implemented price/time-priority matching, partial fills, cancellations, cash/share reservation and settlement, and self-trade prevention using preallocated order pools and hierarchical price bitmaps.
-- Validated behavior with 69 test scenarios, 2,500 seeded randomized commands checked against an independent model, and multi-client socket tests. Normal and sanitizer builds pass CI on Windows, macOS, and Linux.
 
 Work involved: C++, boost::asio sockets, low-latency, trading systems
 
