@@ -26,10 +26,11 @@ Following the internship, I was appointed as the **Frontend and Plugins Head** b
 
 Personal rebuild and extension of my Orbital project, focused on C++ networking and exchange internals.
 
-- Built a single-threaded Boost.Asio server with asynchronous socket reads/writes and a fixed 16-byte TCP protocol for multiple clients.
-- Implemented price/time-priority matching, partial fills, cancellations, cash/share reservation and settlement, and self-trade prevention using preallocated order pools and hierarchical price bitmaps.
+- Built a single-threaded Boost.Asio server supporting multiple TCP clients, with a fixed 16-byte binary protocol, asynchronous networking, a UDP multicast trade feed and C++/terminal clients.
+- Implemented price/time-priority matching, partial fills, cancellations, self-trade prevention and cash/share reservation and settlement, using preallocated order pools, FIFO price levels and hierarchical bitmaps for best-price lookup.
+- Implemented batched TCP I/O and circular outgoing buffers, reducing 1,000-match final-reply latency from approximately 48 ms to 0.36 ms, with server-side handling taking 63 µs; benchmarked 944,000 placement/cancellation requests/s across 64 clients locally.
 
-Work involved: C++, boost::asio sockets, low-latency, trading systems
+Work involved: C++, boost::asio sockets, low-latency, trading systems, benchmarking
 
 **[O(1) Exchange](https://github.com/O-1-Exchange/o1-exchange-engine)** — limit order book and matching engine
 
