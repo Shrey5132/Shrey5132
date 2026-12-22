@@ -29,6 +29,7 @@ Personal rebuild and extension of my Orbital project, focused on C++ networking 
 - Built a single-threaded Boost.Asio exchange server with a fixed 16-byte binary protocol, TCP order entry, a UDP multicast trade feed, and a C++ client library with a terminal client.
 - Implemented price/time-priority matching with partial fills, cancellations, self-trade prevention and cash/share settlement, using preallocated order pools and a bitmap price index for constant-time best-price lookup.
 - Batched replies per client and trades per UDP datagram, with bounded queues that disconnect slow clients without stalling matching. On loopback (Apple M4): about 3 µs to process a 100-fill order, 81 µs roundtrip for a single fill, and 935k requests/s across 64 clients.
+
 Work involved: C++, boost::asio sockets, low-latency, trading systems, benchmarking
 
 **[O(1) Exchange](https://github.com/O-1-Exchange/o1-exchange-engine)** — limit order book and matching engine
